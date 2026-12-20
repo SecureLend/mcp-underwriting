@@ -1,4 +1,6 @@
 # SecureLend Underwriting (MCP)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-securelend-mcp-underwriting-54e38f7e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-securelend-mcp-underwriting-54e38f7e)
+
 
 Public listing wrapper for SecureLend's **remote** underwriting MCP.
 
